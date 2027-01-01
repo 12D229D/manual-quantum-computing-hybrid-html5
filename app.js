@@ -991,7 +991,7 @@ function initQuantumQuiz() {
           <p style="font-size: 1.1rem; color: #38bdf8; margin-bottom: 0.5rem; font-weight: 600;">
             ${quizScore >= 80 ? '🌟 ¡Excelente nivel de dominio en Computación Cuántica Híbrida!' : '📚 Te sugerimos repasar los módulos de Algoritmos NISQ y Mitigación de Errores.'}
           </p>
-          <p>Has completado el diagnóstico interactivo de la Capa 4 de Cómputo Cuántico del portafolio Codex.</p>
+          <p>Has completado el diagnóstico interactivo de la Capa 4 de Cómputo Cuántico del portafolio Future Systems.</p>
         </div>
       `;
       feedbackBox.classList.add('hidden');
